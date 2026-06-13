@@ -1,0 +1,6 @@
+{
+  "name": "Marketplace Profit Pro",
+  "description": "Marketplace profit simulator for sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
