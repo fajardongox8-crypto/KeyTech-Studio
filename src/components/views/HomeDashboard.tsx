@@ -54,7 +54,7 @@ export function HomeDashboard({ onNavigate }: { onNavigate: (view: string) => vo
       const doc = new jsPDF();
       
       doc.setFontSize(16);
-      doc.text('Laporan Ringkasan Kinerja (SellerOS)', 14, 20);
+      doc.text('Laporan Ringkasan Kinerja (KeyTech Studio)', 14, 20);
       
       doc.setFontSize(10);
       doc.text(`Dicetak pada: ${new Date().toLocaleDateString('id-ID')}`, 14, 28);
@@ -82,7 +82,7 @@ export function HomeDashboard({ onNavigate }: { onNavigate: (view: string) => vo
         doc.text('Belum ada simulasi tersimpan.', 14, 54);
       }
 
-      doc.save('Ringkasan_SellerOS.pdf');
+      doc.save('Ringkasan_KeyTechStudio.pdf');
       toast.success('Laporan PDF berhasil diunduh!');
     } catch (error) {
       console.error(error);
@@ -103,7 +103,7 @@ export function HomeDashboard({ onNavigate }: { onNavigate: (view: string) => vo
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.setAttribute('href', url);
-    link.setAttribute('download', 'Ringkasan_SellerOS.csv');
+    link.setAttribute('download', 'Ringkasan_KeyTechStudio.csv');
     link.style.visibility = 'hidden';
     document.body.appendChild(link);
     link.click();
@@ -129,7 +129,7 @@ export function HomeDashboard({ onNavigate }: { onNavigate: (view: string) => vo
     <div className="p-4 md:p-6 overflow-y-auto w-full h-full animate-in fade-in slide-in-from-bottom-2 duration-500">
       <div className="mb-6 md:mb-8 flex flex-col xl:flex-row justify-between xl:items-center gap-4">
         <div>
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900">SellerOS PRO Dashboard</h1>
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900">KeyTech Studio Dashboard</h1>
           <p className="text-sm md:text-base text-slate-500 mt-2">Pusat kendali profitabilitas, analisis biaya operasional, dan perencanaan bisnis e-commerce Anda.</p>
         </div>
         <div className="flex flex-wrap gap-2 md:gap-3 print:hidden">

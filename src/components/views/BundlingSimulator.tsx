@@ -93,33 +93,41 @@ export function BundlingSimulator() {
              </div>
            )}
 
-           <div className="card">
-             <table className="w-full text-left text-sm whitespace-nowrap">
-                <thead>
-                  <tr className="border-b">
-                    <th className="py-2 text-slate-500 font-semibold">Komparasi</th>
-                    <th className="py-2 text-slate-500 font-semibold text-right">Skenario Eceran (Terjual {parsedBundleQty})</th>
-                    <th className="py-2 text-slate-500 font-semibold text-right">Skenario Bundling ({parsedBundleQty} dalam 1)</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100">
-                  <tr>
-                    <td className="py-4 font-semibold text-slate-700">Omzet (Gross)</td>
-                    <td className="py-4 text-right font-mono">{formatRp(parsedRetailPrice * parsedBundleQty)}</td>
-                    <td className="py-4 text-right font-mono">{formatRp(parsedBundlePrice)}</td>
-                  </tr>
-                  <tr>
-                    <td className="py-4 font-semibold text-slate-700">Total Modal (HPP + Kardus)</td>
-                    <td className="py-4 text-right font-mono text-slate-500">- {formatRp(parsedRetailCogs * parsedBundleQty)}</td>
-                    <td className="py-4 text-right font-mono text-slate-500">- {formatRp(totalBundleCogs)}</td>
-                  </tr>
-                  <tr className="bg-slate-50">
-                    <td className="py-4 font-bold text-slate-800 uppercase text-xs">Total Profit Bersih</td>
-                    <td className="py-4 text-right font-mono font-bold text-slate-700">{formatRp(retailProfitScenario)}</td>
-                    <td className={cn("py-4 text-right font-mono font-bold", isLoss ? "text-red-600" : "text-emerald-700")}>{formatRp(bundleProfit)}</td>
-                  </tr>
-                </tbody>
-             </table>
+           <div className="card p-0 overflow-hidden">
+             <div className="overflow-x-auto">
+               <table className="w-full text-left text-sm">
+                 <thead>
+                   <tr className="border-b">
+                     <th className="py-3 px-4 text-slate-500 font-semibold">Komparasi</th>
+                     <th className="py-3 px-4 text-slate-500 font-semibold text-right">
+                       <span className="block">Eceran</span>
+                       <span className="text-xs font-normal text-slate-400">Terjual {parsedBundleQty} pcs</span>
+                     </th>
+                     <th className="py-3 px-4 text-slate-500 font-semibold text-right">
+                       <span className="block">Bundling</span>
+                       <span className="text-xs font-normal text-slate-400">{parsedBundleQty} dalam 1 paket</span>
+                     </th>
+                   </tr>
+                 </thead>
+                 <tbody className="divide-y divide-slate-100">
+                   <tr>
+                     <td className="py-4 px-4 font-semibold text-slate-700">Omzet (Gross)</td>
+                     <td className="py-4 px-4 text-right font-mono">{formatRp(parsedRetailPrice * parsedBundleQty)}</td>
+                     <td className="py-4 px-4 text-right font-mono">{formatRp(parsedBundlePrice)}</td>
+                   </tr>
+                   <tr>
+                     <td className="py-4 px-4 font-semibold text-slate-700">Total Modal (HPP + Kardus)</td>
+                     <td className="py-4 px-4 text-right font-mono text-slate-500">- {formatRp(parsedRetailCogs * parsedBundleQty)}</td>
+                     <td className="py-4 px-4 text-right font-mono text-slate-500">- {formatRp(totalBundleCogs)}</td>
+                   </tr>
+                   <tr className="bg-slate-50">
+                     <td className="py-4 px-4 font-bold text-slate-800 uppercase text-xs">Total Profit Bersih</td>
+                     <td className="py-4 px-4 text-right font-mono font-bold text-slate-700">{formatRp(retailProfitScenario)}</td>
+                     <td className={cn("py-4 px-4 text-right font-mono font-bold", isLoss ? "text-red-600" : "text-emerald-700")}>{formatRp(bundleProfit)}</td>
+                   </tr>
+                 </tbody>
+               </table>
+             </div>
            </div>
         </div>
       </div>
