@@ -45,7 +45,7 @@ export function DashboardLayout() {
           className="cursor-pointer select-none"
           onClick={() => { setActiveView("home"); setIsSidebarOpen(false); }}
         >
-          <h1 className="text-xl font-bold tracking-tighter text-white">KeyTech <span className="text-orange-500">Studio</span></h1>
+          <h1 className="text-xl font-bold tracking-tighter text-white">SellerOS <span className="text-orange-500">PRO</span></h1>
         </div>
         <button onClick={() => setIsSidebarOpen(!isSidebarOpen)} className="text-white p-2">
           {isSidebarOpen ? <X size={24} /> : <Menu size={24} />}
@@ -61,8 +61,8 @@ export function DashboardLayout() {
           className="mb-8 hidden md:block cursor-pointer select-none"
           onClick={() => setActiveView("home")}
         >
-          <h1 className="text-xl font-bold tracking-tighter text-white">KeyTech <span className="text-orange-500">Studio</span></h1>
-          <p className="text-xs text-slate-400 mt-1">Profit Calculator Pro</p>
+          <h1 className="text-xl font-bold tracking-tighter text-white">SellerOS <span className="text-orange-500">PRO</span></h1>
+          <p className="text-xs text-slate-400 mt-1">v3.0 Enterprise</p>
         </div>
         
         <div className="flex-1 overflow-y-auto w-full">

@@ -13,8 +13,8 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'],
         manifest: {
-          name: 'KeyTech Studio',
-          short_name: 'KeyTech',
+          name: 'SellerOS PRO',
+          short_name: 'SellerOS',
           description: 'Multi-platform marketplace profit simulator and pricing calculator for Indonesian sellers.',
           theme_color: '#0f172a',
           background_color: '#0f172a',
